@@ -1,82 +1,55 @@
-<div align="left">
+<!-- Custom SVG assets live in ./assets. No external rendering service or GitHub Action required. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img src="assets/hero-light.svg" width="100%" alt="Maanas Mehta — Industrial Engineering and Data Analytics at Georgia Tech. Model, measure, optimize.">
+  </picture>
+</p>
 
-<sub>GEORGIA INSTITUTE OF TECHNOLOGY &nbsp; / &nbsp; ENGINEERING · DATA · SIMULATION</sub>
-
-# Maanas Mehta
+<p align="center">
+  <a href="https://www.linkedin.com/in/maanas-mehta-2301b7258/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:mmehta89@gatech.edu">Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/maanas1021552-jpg?tab=repositories">All repositories</a>
+</p>
 
 ### Engineering better decisions from complex systems.
 
-Industrial Engineering student at **Georgia Tech**, concentrating in **Data Analytics**. I work at the intersection of scientific computing, machine learning, and optimization—from physical simulations running on supercomputers to predictive models that inform real-world decisions.
-
-[**LinkedIn**](https://www.linkedin.com/in/maanas-mehta-2301b7258/) &nbsp;·&nbsp; [**Email**](mailto:mmehta89@gatech.edu) &nbsp;·&nbsp; [**Projects ↓**](#selected-work)
-
-</div>
-
-<br>
-
-## Selected work
+I'm an **Industrial Engineering student at Georgia Tech**, concentrating in **Data Analytics**. My interests live where **simulation, machine learning, scientific computing, and operations research** overlap. I like building models—and then figuring out what decisions they actually support.
 
 <table>
-<tr>
-<td width="10%" valign="top"><strong>01</strong></td>
-<td valign="top">
-
-### [AeroMaintain ↗](https://github.com/maanas1021552-jpg/AeroMaintain)
-
-**Predictive maintenance · Decision analytics · Simulation**
-
-When should an aircraft engine be serviced—and how does that decision change when maintenance capacity is limited? I built a pipeline around NASA's C-MAPSS turbofan dataset to estimate remaining useful life, calibrate near-term failure risk, and compare maintenance policies under operational constraints.
-
-On a **20-engine development replay**, the risk-triggered policy reduced simulated unplanned failures from **3 to 0** compared with fixed-age servicing. These are scenario results, not real-world deployment claims.
-
-<sub>PYTHON &nbsp; / &nbsp; SCIKIT-LEARN &nbsp; / &nbsp; XGBOOST &nbsp; / &nbsp; OPERATIONS RESEARCH</sub>
-
-[Explore the project and results →](https://github.com/maanas1021552-jpg/AeroMaintain)
-
-</td>
-</tr>
-<tr><td colspan="2"><hr></td></tr>
-<tr>
-<td valign="top"><strong>02</strong></td>
-<td valign="top">
-
-### [SUBLIMED ↗](https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy)
-
-**Scientific software · Numerical methods · Computational astrophysics**
-
-Contributed to a research codebase modeling radiative transfer in cometary gases during work associated with NASA Goddard. I worked on compatibility issues involving the **SUNDIALS/CVODE** solver and made repeat simulations easier by supporting cached builds and runtime-configurable model parameters.
-
-SUBLIMED is an existing scientific research project, originally developed by its credited authors; the linked repository is my working copy, not a claim of original authorship.
-
-<sub>C &nbsp; / &nbsp; SUNDIALS–CVODE &nbsp; / &nbsp; LINUX &nbsp; / &nbsp; SCIENTIFIC COMPUTING</sub>
-
-[Explore the research code →](https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy)
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maanas1021552-jpg/AeroMaintain"><img src="assets/aeromaintain.svg" alt="AeroMaintain: conceptual engine degradation and service decision illustration" width="100%"></a>
+      <h3><a href="https://github.com/maanas1021552-jpg/AeroMaintain">AeroMaintain ↗</a></h3>
+      <p><strong>Predictive maintenance / Decision analytics</strong></p>
+      <p>Uses NASA's C-MAPSS turbofan data to estimate remaining useful life, model near-term failure risk, and simulate maintenance scheduling under service-capacity constraints.</p>
+      <p><code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>Simulation</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy"><img src="assets/sublimed.svg" alt="SUBLIMED: conceptual cometary gas radiative transfer illustration" width="100%"></a>
+      <h3><a href="https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy">SUBLIMED ↗</a></h3>
+      <p><strong>Scientific simulation / Numerical computing</strong></p>
+      <p>My working copy of an existing cometary radiative-transfer research code. Contributed solver compatibility work and more repeatable runs through cached builds and runtime parameters. Original scientific authors are credited in the repository.</p>
+      <p><code>C</code> <code>SUNDIALS/CVODE</code> <code>Numerical methods</code></p>
+    </td>
+  </tr>
 </table>
 
-<br>
+### Experience in the field
 
-## Experience & research
+| Organization | Work |
+| :--- | :--- |
+| **NASA Marshall Space Flight Center** | Integrated computational materials engineering, simulation validation, and high-performance computing workflows. |
+| **NASA Goddard Space Flight Center** | C-based scientific simulation, numerical solver integration, and reproducible model execution. |
+| **Georgia Tech** | Industrial Engineering · **Data Analytics concentration** · optimization and data-driven decision-making. |
 
-| | |
-| :-- | :-- |
-| **NASA Marshall Space Flight Center** | **Integrated Computational Materials Engineering** — analyzing and validating materials-process simulations and working with high-performance computing workflows. |
-| **NASA Goddard Space Flight Center** | **Computational Research Software** — C-based scientific simulation, numerical solver integration, and reproducible model execution. |
-| **Georgia Tech** | **Industrial Engineering · Data Analytics concentration** — interested in optimization, reliability, uncertainty, and data-driven engineering. |
+### What I work with
 
-<br>
-
-## Technical toolkit
-
-| Area | Tools and methods |
-| :-- | :-- |
-| **Programming & analysis** | Python, C/C++, SQL, NumPy, pandas, SciPy |
-| **Machine learning** | scikit-learn, XGBoost, predictive modeling, time-series analysis |
-| **Simulation & HPC** | COMSOL Multiphysics, FLOW-3D, SUNDIALS/CVODE, parallel computing |
-| **Development** | Git, Linux, MATLAB, scientific data visualization |
+**Data & programming** &nbsp; `Python` `C/C++` `SQL` `NumPy` `pandas` `SciPy` `scikit-learn`  
+**Models & simulation** &nbsp; `COMSOL` `FLOW-3D` `SUNDIALS/CVODE` `MATLAB`  
+**Engineering workflows** &nbsp; `Git` `Linux` `HPC` `Parallel computing`
 
 ---
 
-<sub>Interested in predictive modeling, industrial analytics, and scientific software. [Get in touch ↗](mailto:mmehta89@gatech.edu)</sub>
+<p align="center"><sub>Interested in scientific software, reliability, predictive modeling, and practical optimization. <a href="mailto:mmehta89@gatech.edu">Let's connect.</a></sub></p>
