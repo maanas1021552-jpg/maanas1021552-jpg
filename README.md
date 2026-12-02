@@ -1,64 +1,82 @@
-<div align="center">
+<div align="left">
+
+<sub>GEORGIA INSTITUTE OF TECHNOLOGY &nbsp; / &nbsp; ENGINEERING · DATA · SIMULATION</sub>
 
 # Maanas Mehta
 
-### Industrial Engineering @ Georgia Tech
-**Data Analytics Concentration · Scientific Computing · Machine Learning · Simulation**
+### Engineering better decisions from complex systems.
 
-I build tools that turn complex data and physical models into useful engineering decisions.
+Industrial Engineering student at **Georgia Tech**, concentrating in **Data Analytics**. I work at the intersection of scientific computing, machine learning, and optimization—from physical simulations running on supercomputers to predictive models that inform real-world decisions.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maanas-mehta-2301b7258/)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:mmehta89@gatech.edu)
+[**LinkedIn**](https://www.linkedin.com/in/maanas-mehta-2301b7258/) &nbsp;·&nbsp; [**Email**](mailto:mmehta89@gatech.edu) &nbsp;·&nbsp; [**Projects ↓**](#selected-work)
 
 </div>
 
----
+<br>
 
-### About me
-
-I'm studying **Industrial Engineering with a concentration in Data Analytics** at the **Georgia Institute of Technology**. I'm interested in the intersection of **optimization, data science, high-performance computing, and simulation**—especially when the results can guide real engineering decisions.
-
-- **NASA Marshall Space Flight Center:** Working on integrated computational materials engineering, simulation validation, and high-performance computing for manufacturing research.
-- **NASA Goddard Space Flight Center:** Contributed to scientific computing workflows for cometary radiative-transfer simulations, including C-based numerical solvers and repeatable model runs.
-- **Current focus:** Connecting predictive models to decisions through uncertainty-aware analysis, optimization, and simulation.
-
-### Featured projects
+## Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="10%" valign="top"><strong>01</strong></td>
+<td valign="top">
 
-#### [AeroMaintain](https://github.com/maanas1021552-jpg/AeroMaintain)
+### [AeroMaintain ↗](https://github.com/maanas1021552-jpg/AeroMaintain)
 
-**Predictive maintenance & operations analytics**
+**Predictive maintenance · Decision analytics · Simulation**
 
-Uses NASA C-MAPSS turbofan engine data to estimate remaining useful life, model near-term failure risk, and simulate maintenance decisions under service-capacity constraints.
+When should an aircraft engine be serviced—and how does that decision change when maintenance capacity is limited? I built a pipeline around NASA's C-MAPSS turbofan dataset to estimate remaining useful life, calibrate near-term failure risk, and compare maintenance policies under operational constraints.
 
-`Python` · `scikit-learn` · `XGBoost` · `Simulation`
+On a **20-engine development replay**, the risk-triggered policy reduced simulated unplanned failures from **3 to 0** compared with fixed-age servicing. These are scenario results, not real-world deployment claims.
+
+<sub>PYTHON &nbsp; / &nbsp; SCIKIT-LEARN &nbsp; / &nbsp; XGBOOST &nbsp; / &nbsp; OPERATIONS RESEARCH</sub>
+
+[Explore the project and results →](https://github.com/maanas1021552-jpg/AeroMaintain)
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr><td colspan="2"><hr></td></tr>
+<tr>
+<td valign="top"><strong>02</strong></td>
+<td valign="top">
 
-#### [SUBLIMED — Research Code](https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy)
+### [SUBLIMED ↗](https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy)
 
-**Scientific simulation & numerical computing**
+**Scientific software · Numerical methods · Computational astrophysics**
 
-A working copy of a research radiative-transfer code for cometary gases. My contributions focus on solver compatibility and improving repeatable runs through precompiled execution and runtime parameters. Original scientific code is credited to its authors in the repository.
+Contributed to a research codebase modeling radiative transfer in cometary gases during work associated with NASA Goddard. I worked on compatibility issues involving the **SUNDIALS/CVODE** solver and made repeat simulations easier by supporting cached builds and runtime-configurable model parameters.
 
-`C` · `SUNDIALS/CVODE` · `Numerical Modeling` · `HPC`
+SUBLIMED is an existing scientific research project, originally developed by its credited authors; the linked repository is my working copy, not a claim of original authorship.
+
+<sub>C &nbsp; / &nbsp; SUNDIALS–CVODE &nbsp; / &nbsp; LINUX &nbsp; / &nbsp; SCIENTIFIC COMPUTING</sub>
+
+[Explore the research code →](https://github.com/maanas1021552-jpg/SUBLIMED-MaanasCopy)
 
 </td>
 </tr>
 </table>
 
-### Tools I work with
+<br>
 
-**Programming & data:** Python · C/C++ · SQL · NumPy · pandas · SciPy · scikit-learn  
-**Modeling & simulation:** COMSOL Multiphysics · FLOW-3D · SUNDIALS/CVODE · MATLAB  
-**Engineering workflows:** Linux · Git · HPC/parallel computing · Data visualization
+## Experience & research
+
+| | |
+| :-- | :-- |
+| **NASA Marshall Space Flight Center** | **Integrated Computational Materials Engineering** — analyzing and validating materials-process simulations and working with high-performance computing workflows. |
+| **NASA Goddard Space Flight Center** | **Computational Research Software** — C-based scientific simulation, numerical solver integration, and reproducible model execution. |
+| **Georgia Tech** | **Industrial Engineering · Data Analytics concentration** — interested in optimization, reliability, uncertainty, and data-driven engineering. |
+
+<br>
+
+## Technical toolkit
+
+| Area | Tools and methods |
+| :-- | :-- |
+| **Programming & analysis** | Python, C/C++, SQL, NumPy, pandas, SciPy |
+| **Machine learning** | scikit-learn, XGBoost, predictive modeling, time-series analysis |
+| **Simulation & HPC** | COMSOL Multiphysics, FLOW-3D, SUNDIALS/CVODE, parallel computing |
+| **Development** | Git, Linux, MATLAB, scientific data visualization |
 
 ---
 
-<div align="center">
-<sub>Interested in data-driven engineering, scientific software, and making complex systems easier to understand.</sub>
-</div>
+<sub>Interested in predictive modeling, industrial analytics, and scientific software. [Get in touch ↗](mailto:mmehta89@gatech.edu)</sub>
